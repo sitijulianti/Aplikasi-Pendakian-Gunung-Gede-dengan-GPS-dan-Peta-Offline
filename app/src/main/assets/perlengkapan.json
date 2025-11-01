@@ -1,0 +1,70 @@
+{
+  "alatwajib": [
+    { "id": 1, "title": "Tas ransel (carrier/backpack)", "checked": false, "optional": false },
+    { "id": 2, "title": "Tenda", "checked": false, "optional": false },
+    { "id": 3, "title": "Flysheet", "checked": false, "optional": false },
+    { "id": 4, "title": "Jas hujan / Ponco", "checked": false, "optional": false },
+    { "id": 5, "title": "Sleeping Bag (Kantung tidur) / Selimut", "checked": false, "optional": false },
+    { "id": 6, "title": "Botol Minum / Tempat penampung air", "checked": false, "optional": false },
+    { "id": 7, "title": "Senter / Headlamp / Lampu Darurat", "checked": false, "optional": false }
+  ],
+  "alatpelengkap": [
+    { "id": 1, "title": "Tracking Pool", "checked": true, "optional": true },
+    { "id": 2, "title": "Tali temali", "checked": true, "optional": true },
+    { "id": 3, "title": "Power bank", "checked": true, "optional": true },
+    { "id": 4, "title": "Jam Tangan", "checked": true, "optional": true },
+    { "id": 5, "title": "Kursi & Meja", "checked": true, "optional": true }
+  ],
+  "pakaian": [
+    { "id": 1, "title": "Sepatu Hiking", "checked": false, "optional": false },
+    { "id": 2, "title": "Jaket Tebal (Dacron/Windbraker)", "checked": false, "optional": false },
+    { "id": 3, "title": "Dompet", "checked": false, "optional": false },
+    { "id": 4, "title": "Kaos / Kemeja (QuickDry)", "checked": false, "optional": false },
+    { "id": 5, "title": "Celana Hiking (QuickDry)", "checked": false, "optional": false },
+    { "id": 6, "title": "Pakaian Dalam", "checked": false, "optional": false },
+    { "id": 7, "title": "Sarung Tangan", "checked": false, "optional": false },
+    { "id": 8, "title": "Kaos Kaki extra 1 pasang atau lebih", "checked": false, "optional": false },
+    { "id": 9, "title": "Sendal Jepit", "checked": true, "optional": true },
+    { "id": 10, "title": "Slayer", "checked": true, "optional": true },
+    { "id": 11, "title": "Kupluk / Syal", "checked": true, "optional": true }
+  ],
+  "keselamatan": [
+    { "id": 1, "title": "Obat Promag - Telat makan", "checked": false, "optional": false },
+    { "id": 2, "title": "Paracetamol - Pusing", "checked": false, "optional": false },
+    { "id": 3, "title": "Tolak angin / Antangin", "checked": false, "optional": false },
+    { "id": 4, "title": "Hansaplast Rol / Sachet", "checked": false, "optional": false },
+    { "id": 5, "title": "Betadine / Obat Merah", "checked": false, "optional": false },
+    { "id": 6, "title": "Kain kasa / Kapas", "checked": false, "optional": false },
+    { "id": 7, "title": "Emergency Blanket", "checked": false, "optional": false },
+    { "id": 8, "title": "Foot Warmer, Hand Warmer", "checked": true, "optional": true },
+    { "id": 9, "title": "Asamefenamat - Pereda nyeri/Sakit", "checked": true, "optional": true }
+  ],
+  "kebersihandiri": [
+    { "id": 1, "title": "Sikat gigi", "checked": true, "optional": true },
+    { "id": 2, "title": "Sunscreen + Sunblock", "checked": true, "optional": true },
+    { "id": 3, "title": "Tisu Toilet (kering) untuk BAB", "checked": true, "optional": true }
+  ],
+  "alatdapur": [
+    { "id": 1, "title": "Kompor Portable", "checked": false, "optional": false },
+    { "id": 2, "title": "Gas Portable", "checked": false, "optional": false },
+    { "id": 3, "title": "Cooking Set", "checked": false, "optional": false },
+    { "id": 4, "title": "Piring, Gelas, Sendok & Garpu", "checked": false, "optional": false },
+    { "id": 5, "title": "Korek / Pemantik api", "checked": true, "optional": true },
+    { "id": 6, "title": "Pisau (kurang dari 12cm)", "checked": true, "optional": true },
+    { "id": 7, "title": "Sekop mini untuk BAB", "checked": true, "optional": true }
+  ],
+  "konsumsi": [
+    { "id": 1, "title": "Beras", "checked": false, "optional": false },
+    { "id": 2, "title": "Gula, Garam, MSG", "checked": false, "optional": false },
+    { "id": 3, "title": "Kopi, Teh & Susu", "checked": false, "optional": false },
+    { "id": 4, "title": "Minyak goreng", "checked": false, "optional": false },
+    { "id": 5, "title": "Snack", "checked": false, "optional": false },
+    { "id": 6, "title": "Biskuit", "checked": true, "optional": true },
+    { "id": 7, "title": "Madu, Coklat, Gula aren", "checked": true, "optional": true },
+    { "id": 8, "title": "Rempah-rempah", "checked": true, "optional": true },
+    { "id": 9, "title": "Ikan / Ayam / Sapi", "checked": true, "optional": true },
+    { "id": 10, "title": "Nugget", "checked": true, "optional": true },
+    { "id": 11, "title": "Mie Instan", "checked": true, "optional": true },
+    { "id": 12, "title": "Sayuran", "checked": true, "optional": true }
+  ]
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "minggu_ke": "1-2",
+    "hari": {
+      "senin": [
+        { "nama": "Jogging", "durasi": "30 menit" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "10 menit" }
+      ],
+      "selasa": [
+        { "nama": "Latihan kekuatan: Squats, lunges, deadlifts (3 set x 12 repetisi), Plank (3 set x 30 detik)", "durasi": null }
+      ],
+      "rabu": [
+        { "nama": "Bersepeda atau berenang", "durasi": "45 menit" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "10 menit" }
+      ],
+      "kamis": [
+        { "nama": "Naik-turun tangga", "durasi": "20 menit" },
+        { "nama": "Latihan keseimbangan: Yoga atau bosu ball", "durasi": "20 menit" }
+      ],
+      "jumat": [
+        { "nama": "Jogging", "durasi": "30 menit" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "10 menit" }
+      ],
+      "sabtu": [
+        { "nama": "Hiking simulasi: Berjalan di medan miring", "durasi": "1-2 jam" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "10 menit" }
+      ],
+      "minggu": [
+        { "nama": "Istirahat aktif: Jalan santai atau aktivitas ringan lainnya", "durasi": null }
+      ]
+    }
+  },
+  {
+    "minggu_ke": "3-4",
+    "hari": {
+      "senin": [
+        { "nama": "Jogging", "durasi": "45 menit" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "15 menit" }
+      ],
+      "selasa": [
+        { "nama": "Latihan kekuatan: Squats, lunges, deadlifts (4 set x 12 repetisi), Plank (4 set x 45 detik)", "durasi": null }
+      ],
+      "rabu": [
+        { "nama": "Bersepeda atau berenang", "durasi": "1 jam" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "15 menit" }
+      ],
+      "kamis": [
+        { "nama": "Naik-turun tangga", "durasi": "30 menit" },
+        { "nama": "Latihan keseimbangan: Yoga atau bosu ball", "durasi": "30 menit" }
+      ],
+      "jumat": [
+        { "nama": "Jogging", "durasi": "45 menit" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "15 menit" }
+      ],
+      "sabtu": [
+        { "nama": "Hiking simulasi: Berjalan di medan miring", "durasi": "2-3 jam" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "15 menit" }
+      ],
+      "minggu": [
+        { "nama": "Istirahat aktif: Jalan santai atau aktivitas ringan lainnya", "durasi": null }
+      ]
+    }
+  },
+  {
+    "minggu_ke": "5-6",
+    "hari": {
+      "senin": [
+        { "nama": "Jogging", "durasi": "1 jam" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "15 menit" }
+      ],
+      "selasa": [
+        { "nama": "Latihan kekuatan: Squats, lunges, deadlifts (4 set x 15 repetisi), Plank (4 set x 1 menit)", "durasi": null }
+      ],
+      "rabu": [
+        { "nama": "Bersepeda atau berenang", "durasi": "1,5 jam" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "15 menit" }
+      ],
+      "kamis": [
+        { "nama": "Naik-turun tangga", "durasi": "40 menit" },
+        { "nama": "Latihan keseimbangan: Yoga atau bosu ball", "durasi": "40 menit" }
+      ],
+      "jumat": [
+        { "nama": "Jogging", "durasi": "1 jam" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "15 menit" }
+      ],
+      "sabtu": [
+        { "nama": "Hiking simulasi: Berjalan di medan miring", "durasi": "3-4 jam" },
+        { "nama": "Peregangan tubuh penuh", "durasi": "15 menit" }
+      ],
+      "minggu": [
+        { "nama": "Istirahat aktif: Jalan santai atau aktivitas ringan lainnya", "durasi": null }
+      ]
+    }
+  }
+]

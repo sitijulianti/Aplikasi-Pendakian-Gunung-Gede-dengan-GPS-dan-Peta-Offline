@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.LatihanActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/judullatihan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Rekomendasi Latihan Fisik" />
+
+        <TextView
+            android:id="@+id/deskripsi1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Ingin Kuat Mendaki Gunung? Yuk, Lakukan Latihan Fisik Ini!" />
+
+        <TextView
+            android:id="@+id/deskripsi2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Tahukah kamu, sebelum memutuskan untuk naik gunung, alangkah baiknya untuk mempersiapkan beberapa hal, salah satunya adalah latihan fisik agar badan dan otot-otot kamu tidak kaget saat sedang menaiki medan yang terjal atau sulit.Oleh karena itu, kamu perlu melakukan olahraga yang bisa melatih otot kaki dan punggung kamu. Lalu, Latihan fisik apa saja yang bisa kamu lakukan sebagai persiapan kegiatan adventure saat weekend? Yuk, simak pembahasan kami di bawah ini!" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvLatihan"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="4dp"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:id="@+id/sumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="https://hellosehat.com/kebugaran/olahraga-lainnya/latihan-fisik-sebelum-mendaki-gunung/" />
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

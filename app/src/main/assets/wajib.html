@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Checklist Perlengkapan Pendakian</title>
+    <style>
+    body { font-family: Arial, sans-serif; margin: 16px; }
+    h2 { margin-top: 16px; color: #2c3e50; }
+    ul { list-style: none; padding-left: 0; }
+    li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 6px 10px;
+        border-bottom: 1px solid #eee;
+    }
+    li:last-child { border-bottom: none; }
+    input[type="checkbox"] {
+      transform: scale(1.2);
+      cursor: pointer;
+    }
+    /* Style teks opsional */
+  .opsional {
+    color: #888;
+    font-size: 0.9em;
+    margin-left: 5px;
+  }
+  </style>
+</head>
+<body>
+
+<h2>Checklist Perlengkapan Pendakian </h2>
+<em>*wajib diisi</em>
+
+
+<h2>Alat Wajib</h2>
+<ul>
+    <li><label> Tas ransel (carrier/backpack)</label><input type="checkbox"></li>
+    <li><label>Tenda</label><input type="checkbox"></li>
+    <li><label>Flysheet</label><input type="checkbox"></li>
+    <li><label>Jas hujan / Ponco</label><input type="checkbox"></li>
+    <li><label>Sleeping Bag (Kantung tidur) / Selimut</label><input type="checkbox"></li>
+    <li><label>Botol Minum / Tempat penampung air</label><input type="checkbox"></li>
+    <li><label>Senter / Headlamp / Lampu Darurat</label><input type="checkbox"></li>
+</ul>
+
+<h2>Alat Pelengkap</h2>
+<ul>
+    <li><label>Tracking Pool</label><em class="opsional">(Opsional)</em></li>
+    <li><label>Tali temali</label><em class="opsional">(Opsional)</em></li>
+    <li><label>Power bank</label><em class="opsional">(Opsional)</em></li>
+    <li><label>Jam Tangan</label><em class="opsional">(Opsional)</em></li>
+    <li><label>Kursi & Meja</label><em class="opsional">(Opsional)</em></li>
+</ul>
+
+<h2>Pakaian</h2>
+<ul>
+    <li><label>Sepatu Hiking</label><input type="checkbox"> </li>
+    <li><label>Jaket Tebal (Dacron/Windbraker)</label><input type="checkbox"> </li>
+    <li><span>Dompet</span><input type="checkbox"></li>
+    <li><span>Kaos / Kemeja (QuickDry)</span><input type="checkbox"></li>
+    <li><span>Celana Hiking (QuickDry)</span><input type="checkbox"></li>
+    <li><span>Pakaian Dalam</span><input type="checkbox"></li>
+    <li><span>Sarung Tangan</span><input type="checkbox"></li>
+    <li><span>Kaos Kaki extra 1 pasang atau lebih</span><input type="checkbox"></li>
+    <li><label>Sendal Jepit</label><em class="opsional">(Opsional)</em></li>
+    <li><span>Slayer</span><em class="opsional">(Opsional)</em></li>
+    <li><label>Kupluk / Syal</label><em class="opsional">(Opsional)</em></li>
+</ul>
+
+<h2>Keselamatan</h2>
+<ul>
+    <li><span>Obat Promag - Telat makan</span><input type="checkbox"></li>
+    <li><span>Paracetamol - Pusing</span><input type="checkbox"></li>
+    <li><span>Tolak angin / Antangin</span><input type="checkbox"></li>
+    <li><span>Hansaplast Rol / Sachet</span><input type="checkbox"></li>
+    <li><span>Betadine / Obat Merah</span><input type="checkbox"></li>
+    <li><span>Kain kasa / Kapas</span><input type="checkbox"></li>
+    <li><span>Emergency Blanket</span><input type="checkbox"></li>
+    <li><span>Foot Warmer, Hand Warmer</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Asamefenamat - Pereda nyeri/Sakit</span><em class="opsional">(Opsional)</em></li>
+</ul>
+
+<h2>Kebersihan Diri</h2>
+<ul>
+    <li><span>Sikat gigi</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Sunscreen + Sunblock</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Tisu Toilet (kering) untuk BAB</span><em class="opsional">(Opsional)</em></li>
+</ul>
+
+<h2>Alat Dapur</h2>
+<ul>
+    <li><span>Kompor Portable</span><input type="checkbox"></li>
+    <li><span>Gas Portable</span><input type="checkbox"></li>
+    <li><span>Cooking Set</span><input type="checkbox"></li>
+    <li><span>Piring, Gelas, Sendok & Garpu</span><input type="checkbox"></li>
+    <li><span>Korek / Pemantik api</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Pisau (kurang dari 12cm)</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Sekop mini untuk BAB</span><em class="opsional">(Opsional)</em></li>
+</ul>
+
+<h2>Konsumsi</h2>
+<ul>
+    <li><span>Beras</span><input type="checkbox"></li>
+    <li><span>Gula, Garam, MSG</span><input type="checkbox"></li>
+    <li><span>Kopi, Teh & Susu</span><input type="checkbox"></li>
+    <li><span>Minyak goreng</span><input type="checkbox"></li>
+    <li><span>Snack</span><input type="checkbox"></li>
+    <li><span>Biskuit</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Madu, Coklat, Gula aren</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Rempah-rempah</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Ikan / Ayam / Sapi</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Nugget</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Mie Instan</span><em class="opsional">(Opsional)</em></li>
+    <li><span>Sayuran</span><em class="opsional">(Opsional)</em></li>
+</ul>
+
+
+</body>
+</html>

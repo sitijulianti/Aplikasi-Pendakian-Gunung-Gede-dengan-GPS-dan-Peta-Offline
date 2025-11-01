@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [{
+    "type": "Feature",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [106.997, -6.726],
+        [107.001, -6.728],
+        [107.006, -6.729]
+      ]
+    },
+    "properties": {
+      "nama": "Jalur Cibodas",
+      "tinggi_awal": 1400,
+      "tinggi_akhir": 2900
+    }
+  }]
+}
